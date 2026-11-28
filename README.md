@@ -1,4 +1,4 @@
-![Hi, I'm Svetoslava Savova](https://capsule-render.vercel.app/api?type=rect&color=BBBBF2&height=120&text=Hi%2C%20I%27m%20Svetoslava%20Savova&fontColor=CACAEF&fontSize=36)
+![Hi, I'm Svetoslava Savova](https://capsule-render.vercel.app/api?type=rect&color=E6E6FA&height=120&text=Hi%2C%20I%27m%20Svetoslava%20Savova&fontColor=BBBBF2&fontSize=36)
 **Software Engineering Student at Sofia University**
 in Bulgaria. I enjoy programming and exploring how software can
 solve problems in healthcare.
