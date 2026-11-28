@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Svetoslava Savova 👋
 
-<!--
-**Svetoslava11/Svetoslava11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Software Engineering student at Sofia University
+in Bulgaria. I enjoy programming and exploring how software can
+solve problems in healthcare.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data structures and algorithms in C++
+- Object-oriented programming and software design
+
+## What I'm interested in
+
+- Robotics and artificial intelligence
+- Applications of AI in medicine
+
+I'm looking to gain hands-on experience by building projects
+and working with other developers.
